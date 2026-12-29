@@ -14,9 +14,9 @@
 ![macOS](https://img.shields.io/badge/OS-macOS-000000?logo=apple&logoColor=white)
 ![Linux](https://img.shields.io/badge/OS-Linux-FCC624?logo=linux&logoColor=black)
 
-JARVIS is a cross-platform desktop voice assistant that can hear, see, speak, control the computer, manage files, search the web, and run extensible actions.
+<a href="https://hits.sh/github.com/Ravishyamsingh/Jervis-assistant/"><img alt="Hits" src="https://hits.sh/github.com/Ravishyamsingh/Jervis-assistant.svg?label=Viewer%20Count&color=355C7D&labelColor=4083e9"/></a>
 
-This repository is based on [MARK LVI by FatihMakes](https://github.com/FatihMakes/Mark-LVI).
+JARVIS is a cross-platform desktop voice assistant that can hear, see, speak, control the computer, manage files, search the web, and run extensible actions.
 
 ## Features
 
@@ -100,4 +100,8 @@ On first launch, enter the Gemini API key when prompted. The key is stored in `c
 
 ## License and Attribution
 
-Copyright (c) 2026 FatihMakes. Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Commercial use is not permitted. See [LICENSE](LICENSE).
+Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Commercial use is not permitted. See [LICENSE](LICENSE).
+
+## Developer
+
+[![Developer: Ravi Shyam Singh](https://img.shields.io/badge/Developer-Ravi%20Shyam%20Singh-355C7D?style=for-the-badge)](https://www.linkedin.com/in/ravi-shyam-singh-790273367/)
