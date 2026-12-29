@@ -104,4 +104,6 @@ Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). 
 
 ## Developer
 
-[![Developer: Ravi Shyam Singh](https://img.shields.io/badge/Developer-Ravi%20Shyam%20Singh-355C7D?style=for-the-badge)](https://www.linkedin.com/in/ravi-shyam-singh-790273367/)
+![Developer: Ravi Shyam Singh](https://img.shields.io/badge/Developer-Ravi%20Shyam%20Singh-355C7D?style=for-the-badge)
+
+LinkedIn: [Ravi Shyam Singh](https://www.linkedin.com/in/ravi-shyam-singh-790273367/)
